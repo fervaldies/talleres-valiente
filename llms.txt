@@ -9,6 +9,14 @@
 - Servicios: mantenimiento y puesta a punto, diagnóstico de motor, frenos, cambio de aceite y filtros (incluido filtro de habitáculo), suspensión y dirección, transmisión, baterías, Pre-ITV, cambio de correa de distribución, cambio de volante bimasa, reparación de turbo
 - Zona: Boadilla del Monte, Majadahonda, Villaviciosa de Odón, Pozuelo de Alarcón, Las Rozas, Alcorcón
 - Reconocimiento: premio Laurel de Oro – Empresa Recomendada (Radioturismo, programa Boadilla al Día, 2013)
-- También aparece en: https://www.ayuntamientoboadilladelmonte.org/tu-ciudad/guia-util/telefonos-y-direcciones/talleres-valiente
-- Opiniones de clientes: https://search.google.com/local/reviews?placeid=ChIJnwo6IoiPQQ0R_zGCOAw9I8c
-- Web: https://talleresvalienteboadilla.es/
+
+## Web
+
+- [Página principal](https://talleresvalienteboadilla.es/): servicios, horario, fotos, preguntas frecuentes y contacto
+- [Aviso legal y privacidad](https://talleresvalienteboadilla.es/aviso-legal.html): datos del titular
+
+## Fichas y opiniones
+
+- [Opiniones en Google](https://search.google.com/local/reviews?placeid=ChIJnwo6IoiPQQ0R_zGCOAw9I8c): reseñas de clientes
+- [Cómo llegar (Google Maps)](https://www.google.com/maps/search/?api=1&query=TALLERES+VALIENTE&query_place_id=ChIJnwo6IoiPQQ0R_zGCOAw9I8c): ubicación del taller
+- [Ayuntamiento de Boadilla del Monte](https://www.ayuntamientoboadilladelmonte.org/tu-ciudad/guia-util/telefonos-y-direcciones/talleres-valiente): ficha en la guía municipal
