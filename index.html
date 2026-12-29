@@ -29,7 +29,9 @@
   "url": "https://talleresvalienteboadilla.es/",
   "image": [
     "https://talleresvalienteboadilla.es/img/fachada.webp",
-    "https://talleresvalienteboadilla.es/img/banco-trabajo.webp"
+    "https://talleresvalienteboadilla.es/img/banco-trabajo.webp",
+    "https://talleresvalienteboadilla.es/img/clasico-ford-mustang-1966.webp",
+    "https://talleresvalienteboadilla.es/img/clasico-rolls-royce.webp"
   ],
   "foundingDate": "1986",
   "telephone": "+34916331180",
@@ -106,7 +108,7 @@
     {"@type": "Question", "name": "¿Cómo pido presupuesto o cita?",
      "acceptedAnswer": {"@type": "Answer", "text": "Llamando al 916 33 11 80 o al móvil 640 661 293, por WhatsApp al 640 661 293, escribiendo a talleresvaliente@yahoo.es o pasando directamente por el taller."}},
     {"@type": "Question", "name": "¿Reparáis coches clásicos?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Sí, somos especialistas en coches clásicos. Llevamos desde 1986 reparando y manteniendo coches de todas las épocas, y conocemos bien la mecánica de los modelos antiguos."}},
+     "acceptedAnswer": {"@type": "Answer", "text": "Sí, somos especialistas en coches clásicos. Llevamos desde 1986 reparando y manteniendo coches de todas las épocas, y conocemos bien la mecánica de los modelos antiguos. Reparamos todas las marcas: Rolls-Royce, Bentley, Maserati, Jaguar, BMW, Mercedes-Benz, Porsche, Volkswagen, Seat, Citroën y muchas más."}},
     {"@type": "Question", "name": "¿Trabajáis con coches de gasolina y diésel?",
      "acceptedAnswer": {"@type": "Answer", "text": "Sí, hacemos mantenimiento, puesta a punto y reparaciones en vehículos de gasolina y diésel."}},
     {"@type": "Question", "name": "¿Atendéis a clientes de fuera de Boadilla?",
@@ -175,6 +177,15 @@ h2 .r{color:var(--red)}
 .gallery .w2{grid-column:span 2}
 .gallery .h2{grid-row:span 2}
 @media(max-width:700px){.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:160px}}
+.classics{background:var(--ink);color:#fff}
+.classics .lead{color:rgba(255,255,255,.8);margin-bottom:20px}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.brands span{border:1px solid rgba(255,255,255,.35);padding:6px 13px;border-radius:999px;font-size:.92rem}
+.cars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 14px}
+.cars img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:#333}
+.cars figcaption{font-size:.95rem;font-weight:600;margin-top:7px;line-height:1.3}
+.classics .note{font-size:.85rem;color:rgba(255,255,255,.65);margin-top:22px}
+@media(max-width:800px){.cars{grid-template-columns:1fr 1fr;gap:14px 10px}.cars figcaption{font-size:.88rem}}
 .band{background:var(--red);color:#fff}
 .band h2{color:#fff}
 .band .lead{color:rgba(255,255,255,.88)}
@@ -215,6 +226,7 @@ footer a{color:#fff}
     <a class="logo" href="#">TALLERES<em>VALIENTE</em></a>
     <nav>
       <a href="#servicios">Servicios</a>
+      <a href="#clasicos">Clásicos</a>
       <a href="#taller">El taller</a>
       <a href="#fotos">Fotos</a>
       <a href="#faq">Preguntas</a>
@@ -250,7 +262,7 @@ footer a{color:#fff}
     <h2>Servicios</h2>
     <p class="lead">Mantenimiento y reparación de turismos de gasolina y diésel. Si no ves lo que necesitas, llámanos y te lo decimos.</p>
     <div class="grid">
-      <div class="card"><h3>Coches clásicos</h3><p>Somos especialistas: mantenimiento y reparación de clásicos con la experiencia de 40 años de taller.</p></div>
+      <div class="card"><h3>Coches clásicos</h3><p>Somos especialistas: mantenimiento y reparación de clásicos con la experiencia de 40 años de taller. <a href="#clasicos">Ver fotos</a></p></div>
       <div class="card"><h3>Mantenimiento y puesta a punto</h3><p>Revisiones periódicas para que el coche esté siempre a punto.</p></div>
       <div class="card"><h3>Diagnóstico de motor</h3><p>Localizamos la avería antes de tocar nada, para que solo pagues lo que hace falta.</p></div>
       <div class="card"><h3>Frenos</h3><p>Revisión y reparación del sistema de frenos: pastillas, discos y líquido.</p></div>
@@ -264,6 +276,33 @@ footer a{color:#fff}
       <div class="card"><h3>Turbo</h3><p>Diagnóstico y reparación del turbo.</p></div>
       <div class="card"><h3>Gasolina y diésel</h3><p>Trabajamos con motores de gasolina y diésel de todas las marcas.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="clasicos" class="classics">
+  <div class="wrap">
+    <h2>Nos encantan los coches clásicos</h2>
+    <p class="lead">Reparamos y mantenemos clásicos de todas las marcas. Estos son algunos de los que han pasado por el taller últimamente.</p>
+    <div class="brands"><span>Rolls-Royce</span><span>Bentley</span><span>Maserati</span><span>Jaguar</span><span>BMW</span><span>Mercedes-Benz</span><span>Porsche</span><span>Volkswagen</span><span>Ford</span><span>Citroën</span><span>Seat</span><span>Renault</span><span>Honda</span><span>y muchas más</span></div>
+    <div class="cars">
+      <figure><img src="img/clasico-ford-mustang-1966.webp" width="960" height="540" loading="lazy" alt="Ford Mustang clásico verde de 1966 en el taller"><figcaption>Ford Mustang de 1966</figcaption></figure>
+      <figure><img src="img/clasico-rolls-royce.webp" width="960" height="540" loading="lazy" alt="Rolls-Royce clásico con el capó abierto durante una reparación"><figcaption>Rolls-Royce</figcaption></figure>
+      <figure><img src="img/clasico-citroen-traction-avant.webp" width="960" height="540" loading="lazy" alt="Citroën Traction Avant negro y crema entrando en el taller"><figcaption>Citroën Traction Avant</figcaption></figure>
+      <figure><img src="img/clasico-bmw-2002.webp" width="810" height="456" loading="lazy" alt="BMW 2002 naranja en la puerta de Talleres Valiente"><figcaption>BMW 2002</figcaption></figure>
+      <figure><img src="img/clasico-mercedes-clase-s-w116.webp" width="960" height="540" loading="lazy" alt="Mercedes-Benz Clase S W116 dorado frente al taller"><figcaption>Mercedes-Benz Clase S (W116)</figcaption></figure>
+      <figure><img src="img/clasico-volkswagen-escarabajo-cabrio.webp" width="960" height="540" loading="lazy" alt="Volkswagen Escarabajo descapotable granate dentro del taller"><figcaption>Volkswagen Escarabajo Cabrio</figcaption></figure>
+      <figure><img src="img/clasico-seat-600.webp" width="960" height="540" loading="lazy" alt="Seat 600 blanco en el elevador del taller"><figcaption>Seat 600</figcaption></figure>
+      <figure><img src="img/clasico-porsche-924.webp" width="809" height="455" loading="lazy" alt="Porsche 924 rojo en la puerta de Talleres Valiente"><figcaption>Porsche 924</figcaption></figure>
+      <figure><img src="img/clasico-renault-12.webp" width="800" height="450" loading="lazy" alt="Renault 12 blanco dentro del taller"><figcaption>Renault 12</figcaption></figure>
+      <figure><img src="img/clasico-honda-civic.webp" width="960" height="540" loading="lazy" alt="Honda Civic rojo de primera generación en la puerta del taller"><figcaption>Honda Civic de primera generación</figcaption></figure>
+      <figure><img src="img/clasico-motor-rolls-royce.webp" width="960" height="540" loading="lazy" alt="Motor Rolls-Royce en revisión"><figcaption>Motor Rolls-Royce</figcaption></figure>
+      <figure><img src="img/clasico-bentley.webp" width="960" height="540" loading="lazy" alt="Emblema de un Bentley clásico en el taller"><figcaption>Bentley</figcaption></figure>
+    </div>
+    <div class="btns">
+      <a class="btn wa" href="https://wa.me/34640661293?text=Hola%2C%20quer%C3%ADa%20consultar%20sobre%20mi%20coche%20cl%C3%A1sico" target="_blank" rel="noopener">💬 Consúltanos por tu clásico</a>
+      <a class="btn ghost" href="tel:+34916331180">📞 916 33 11 80</a>
+    </div>
+    <p class="note">Taller independiente, no vinculado a las marcas mencionadas. Los nombres se usan solo para indicar los vehículos que reparamos.</p>
   </div>
 </section>
 
@@ -327,7 +366,7 @@ footer a{color:#fff}
     <details><summary>¿Qué servicios ofrecéis?</summary><ul class="svc"><li>Mantenimiento y reparación de coches clásicos</li><li>Mantenimiento de vehículos y puesta a punto</li><li>Diagnóstico de motor</li><li>Frenos: revisión y reparación</li><li>Cambio de aceite y filtros (aceite, aire y habitáculo)</li><li>Suspensión y dirección</li><li>Transmisión</li><li>Baterías</li><li>Pre-ITV</li><li>Cambio de correa de distribución</li><li>Cambio de volante bimasa</li><li>Reparación de turbo</li><li>Motores de gasolina y diésel</li></ul></details>
     <details><summary>¿Qué horario tiene el taller?</summary><p>De lunes a viernes de 8:00 a 15:00. Sábados y domingos cerrado.</p></details>
     <details><summary>¿Cómo pido presupuesto o cita?</summary><p>Llamando al 916 33 11 80 o al móvil 640 661 293, por WhatsApp al 640 661 293, escribiendo a talleresvaliente@yahoo.es o pasando directamente por el taller.</p></details>
-    <details><summary>¿Reparáis coches clásicos?</summary><p>Sí, somos especialistas en coches clásicos. Llevamos desde 1986 reparando y manteniendo coches de todas las épocas, y conocemos bien la mecánica de los modelos antiguos.</p></details>
+    <details><summary>¿Reparáis coches clásicos?</summary><p>Sí, somos especialistas en coches clásicos. Llevamos desde 1986 reparando y manteniendo coches de todas las épocas, y conocemos bien la mecánica de los modelos antiguos. Reparamos todas las marcas: Rolls-Royce, Bentley, Maserati, Jaguar, BMW, Mercedes-Benz, Porsche, Volkswagen, Seat, Citroën y muchas más.</p></details>
     <details><summary>¿Trabajáis con coches de gasolina y diésel?</summary><p>Sí, hacemos mantenimiento, puesta a punto y reparaciones en vehículos de gasolina y diésel.</p></details>
     <details><summary>¿Atendéis a clientes de fuera de Boadilla?</summary><p>Sí, atendemos a clientes de toda la zona: Majadahonda, Villaviciosa de Odón, Pozuelo, Las Rozas y Alcorcón.</p></details>
   </div>
